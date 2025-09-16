@@ -1,1 +1,5 @@
-# created by virtualenv automatically
+__pycache__/
+*.pyc
+*.npy
+face_dataset/
+venv/
